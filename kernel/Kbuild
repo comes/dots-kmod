@@ -1,0 +1,3 @@
+obj-m := dotsfb.o
+dotsfb-y := dots_shim.o dots_core_blob.o
+ccflags-y += -Wall -Wextra -Wno-unused-parameter

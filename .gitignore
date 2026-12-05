@@ -1,0 +1,10 @@
+target/
+build/
+kernel/*.o
+kernel/*.ko
+kernel/*.mod
+kernel/*.mod.c
+kernel/.*.cmd
+kernel/modules.order
+kernel/Module.symvers
+kernel/.tmp_versions/

@@ -1,0 +1,5 @@
+[build]
+target = "aarch64-unknown-none"
+
+[target.aarch64-unknown-none]
+rustflags = ["-C", "panic=abort", "-C", "relocation-model=static", "-C", "force-unwind-tables=no"]
